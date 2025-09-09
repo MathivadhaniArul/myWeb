@@ -21,6 +21,11 @@ public String get1(@PathVariable String a)
 {return a+" "+"Mathi";
 	}
 
+@GetMapping(value="/get2/{b}")
+public String get2(@PathVariable String b)
+{return b+" "+"get2";
+	}
+
 @GetMapping(value="/get2/{a}/{b}")
 public List<Integer> get2(@PathVariable int a,@PathVariable int b)
 {
